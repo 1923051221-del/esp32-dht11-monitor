@@ -1,0 +1,6 @@
+{
+  "device": "esp32-dht11",
+  "time": "2026-12-17 14:00:00",
+  "temperature": 0,
+  "humidity": 0
+}
